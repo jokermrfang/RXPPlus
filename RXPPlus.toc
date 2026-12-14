@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: RXP Plus
+## Notes: 任务高亮、漏接提醒、跳过记录与路线提示
+## Dependencies: RXPGuides
+## OptionalDeps: PathLab
+## SavedVariablesPerCharacter: RXPPlusDB
+## Version: 0.1.0
+
+Guide.lua
+Display.lua
+Routes.lua
+Events.lua
